@@ -12,6 +12,7 @@
     <PublishSingleFile>true</PublishSingleFile>
     <IncludeNativeLibrariesInSingleFile>true</IncludeNativeLibrariesInSingleFile>
     <ApplicationIcon>AppIcon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
     <FileVersion>1.0.3.0</FileVersion>
   </PropertyGroup>
 
@@ -22,6 +23,7 @@
 
   <ItemGroup>
     <Content Include="AppIcon.ico" />
+    <EmbeddedResource Include="MonitorPlaylist.js" />
   </ItemGroup>
 
   <ItemGroup>
