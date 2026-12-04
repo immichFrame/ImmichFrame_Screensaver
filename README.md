@@ -46,6 +46,9 @@
 ### Notes
 
 
+- In full-screen mode, each monitor on the extended Windows desktop runs its own slideshow using the configured URL. For ImmichFrame slideshows, each photo or video ID belongs to one monitor for the duration of the session. Include at least as many distinct assets as monitors. Windows display duplication mirrors the same image.
+- Move the mouse, click, touch a screen or press a key to exit the screensaver on all monitors.
+
 - The screensaver must have access to the network or Internet to fetch images from your backend.  
 - Recommended to use a globally accessible location for the `.scr` file to avoid permission issues.  
 

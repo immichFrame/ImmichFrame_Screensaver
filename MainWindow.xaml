@@ -6,8 +6,9 @@
         xmlns:wpf="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
         xmlns:local="clr-namespace:ImmichFrame_Screensaver"
         mc:Ignorable="d"
-        Title="ImmichFrame" WindowStyle="None" WindowState="Maximized" Background="Black">
-    <Grid x:Name="OuterGrid" Background="Black" IsHitTestVisible="True" Focusable="True">
-        <wpf:WebView2 x:Name="WebView" HorizontalAlignment="Stretch" VerticalAlignment="Stretch" IsHitTestVisible="False"/>
+        Title="ImmichFrame" WindowStyle="None" ResizeMode="NoResize" WindowStartupLocation="Manual"
+        ShowInTaskbar="False" Topmost="True" Background="Black" Cursor="None">
+    <Grid Background="Black">
+        <wpf:WebView2 x:Name="WebView" IsHitTestVisible="False" Focusable="False"/>
     </Grid>
 </Window>
